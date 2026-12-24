@@ -1,0 +1,3 @@
+[submodule "baikal"]
+	path = baikal
+	url = git@github.com:gummyWalrus/Baikal.git
