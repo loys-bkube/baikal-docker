@@ -34,7 +34,7 @@ RUN composer config platform.php 8.2 &&\
   mkdir -p Specific/db config
 
 # Final Docker image
-FROM nginx:1.31.3
+FROM nginx:1.31.11
 
 # Install dependencies: PHP (with libffi dependency) & SQLite3
 RUN curl -o /etc/apt/trusted.gpg.d/php.gpg https://packages.sury.org/php/apt.gpg &&\
